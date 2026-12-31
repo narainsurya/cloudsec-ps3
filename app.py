@@ -1,2 +1,2 @@
-version = 2
-print('Feature A added')
+version = 3
+print('Buggy change')
